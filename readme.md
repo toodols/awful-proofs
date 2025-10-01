@@ -1,0 +1,5 @@
+I played around with lean and I think propositions as types are really cool. I tried seeing how far I could take it in typescript and the answer was not very far.
+
+the key issue is I have no idea how to translate the rw tactic to get it to rewrite terms nested inside another term. Without it I can't even prove that 1+1=2. I suppose I would need some sort of destructuring though I'm averse to introducing new axioms if they can be proven without it.
+
+even if I succeed with the above, I don't think I could represent induction. It would be defined as P 0 -> (P x -> P (x+1) ) -> n -> P n, but it's not possible to represent P n as an arbitrary predicate in typescript in a "sound" way. I think it might have something to do with needing dependent type theory. Or maybe it's a skill issue and I'm just doing it wrong
